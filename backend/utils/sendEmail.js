@@ -19,6 +19,7 @@ async function sendEmail({ to, subject, html }) {
 
   const { error } = await resend.emails.send({
     from: "Rinifaza Store <onboarding@resend.dev>",
+    replyTo: "rinifaza.store@gmail.com",
     to: recipients,
     subject,
     html,
