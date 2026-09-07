@@ -6,7 +6,7 @@ import { translations } from "../utils/translations";
 const LanguageContext = createContext();
 
 export const LanguageProvider = ({ children }) => {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("fr");
 
   function updateDocumentDirection(lang) {
     if (typeof document !== "undefined") {
@@ -18,7 +18,7 @@ export const LanguageProvider = ({ children }) => {
 
   useEffect(() => {
     // Load language from localStorage on mount
-    const savedLanguage = localStorage.getItem("language");
+    const savedLanguage = localStorage.getItem("languagePreference");
     if (savedLanguage && ["en", "fr", "ar"].includes(savedLanguage)) {
       setTimeout(() => {
         setLanguage(savedLanguage);
@@ -29,7 +29,7 @@ export const LanguageProvider = ({ children }) => {
 
   const changeLanguage = (lang) => {
     setLanguage(lang);
-    localStorage.setItem("language", lang);
+    localStorage.setItem("languagePreference", lang);
     updateDocumentDirection(lang);
   };
 
