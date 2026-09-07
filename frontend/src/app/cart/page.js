@@ -216,6 +216,11 @@ export default function CartPage() {
                 <p className="text-white/50 text-sm mt-4">{t("paymentReferenceNote")}</p>
               </div>
 
+              <div className="max-w-md mx-auto -mt-4 mb-8 text-center text-white/60 text-sm leading-relaxed">
+                <p>{t("depositDeliveryNotice")}</p>
+                <p>{t("instantTransferNotice")}</p>
+              </div>
+
               <div className="text-left max-w-md mx-auto bg-white/5 border border-white/10 rounded-3xl p-6">
                 <h3 className="text-xl font-bold text-gold-gradient mb-2 text-center">
                   {t("uploadProofTitle")}
