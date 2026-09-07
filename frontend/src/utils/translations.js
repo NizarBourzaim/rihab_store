@@ -269,7 +269,7 @@ export const translations = {
     phone: "Numéro de Téléphone",
     address: "Adresse",
     orderSuccess: "En Attente du Paiement d'Avance",
-    orderConfirmed: "Commande Réussie !",
+    orderConfirmed: "Commande Réussie!",
     orderNumber: "Votre numéro de commande est",
     contactSoon: "Nous vous contacterons bientôt.",
     continueShopping: "Continuer les Achats",

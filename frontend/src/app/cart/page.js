@@ -169,7 +169,7 @@ export default function CartPage() {
               </svg>
             )}
           </div>
-          <h2 className="text-3xl font-bold text-white mb-4">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4 whitespace-nowrap">
             {proofSubmitted ? t("orderConfirmed") : t("orderSuccess")}
           </h2>
 
