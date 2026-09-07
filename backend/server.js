@@ -24,8 +24,12 @@ app.use(
 );
 const allowedOrigins = [
   process.env.CLIENT_URL,
+  "https://rinifaza.com",
+  "https://www.rinifaza.com",
   "http://localhost:3000",
-].filter(Boolean);
+]
+  .filter(Boolean)
+  .map((origin) => origin.replace(/\/$/, ""));
 
 app.use(cors({
   origin: allowedOrigins,
