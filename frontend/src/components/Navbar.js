@@ -145,7 +145,7 @@ export default function Navbar() {
           onClick={() => setIsMobileMenuOpen(false)}
           className="text-gold-gradient uppercase shrink-0"
           style={{
-            fontFamily: "'Cinzel', serif",
+            fontFamily: "Georgia, serif",
             fontSize: "clamp(0.95rem, 2.5vw, 1.2rem)",
             fontWeight: 600,
             letterSpacing: "0.1em",
