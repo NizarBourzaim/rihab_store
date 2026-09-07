@@ -260,7 +260,7 @@ router.post("/forgot-password", authLimiter, async (req, res) => {
 
     await user.save();
 
-    const resetUrl = `${process.env.CLIENT_URL}/reset-password?token=${resetToken}`;
+    const resetUrl = `https://rinifaza.com/reset-password?token=${resetToken}`;
 
     await sendEmail({
       to: user.email,
