@@ -9,6 +9,7 @@ import Image from "next/image";
 import API_URL from "../../utils/api";
 import { useLanguage } from "../../context/LanguageContext";
 import BackButton from "../../components/BackButton";
+import { trackViewItemList } from "../../utils/gtag";
 
 export default function ProductsClient({ initialProducts = [] }) {
   const { t } = useLanguage();
@@ -25,6 +26,7 @@ export default function ProductsClient({ initialProducts = [] }) {
       try {
         const { data } = await axios.get(`${API_URL}/api/products`);
         setProducts(data);
+        trackViewItemList(data);
       } catch (err) {
         console.error("Failed to refresh products:", err);
       }

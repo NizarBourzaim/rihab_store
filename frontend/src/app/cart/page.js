@@ -9,7 +9,7 @@ import API_URL from "../../utils/api";
 import bankDetails from "../../utils/bankDetails";
 import BackButton from "../../components/BackButton";
 import { useLanguage } from "../../context/LanguageContext";
-import { trackPurchase } from "../../utils/gtag";
+import { trackBeginCheckout, trackPurchase, trackRemoveFromCart } from "../../utils/gtag";
 
 function CopyField({ label, value, t }) {
   const [copied, setCopied] = useState(false);
@@ -84,6 +84,7 @@ export default function CartPage() {
 
     try {
       setLoading(true);
+      trackBeginCheckout(cartItems, total);
 
       const payload = {
         customerName: customer.customerName,
@@ -350,7 +351,10 @@ export default function CartPage() {
                     />
 
                     <button
-                      onClick={() => removeFromCart(itemKey)}
+                      onClick={() => {
+                        trackRemoveFromCart(item);
+                        removeFromCart(itemKey);
+                      }}
                       className="bg-red-600/80 hover:bg-red-600 text-white px-5 py-3 rounded-2xl transition-colors"
                     >
                       {t("remove")}

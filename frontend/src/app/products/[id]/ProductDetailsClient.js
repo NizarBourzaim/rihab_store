@@ -8,7 +8,7 @@ import { useParams } from "next/navigation";
 import API_URL from "../../../utils/api";
 import { useLanguage } from "../../../context/LanguageContext";
 import BackButton from "../../../components/BackButton";
-import { trackAddToCart } from "../../../utils/gtag";
+import { trackAddToCart, trackViewItem } from "../../../utils/gtag";
 
 const ALL_SIZES = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"];
 
@@ -37,6 +37,7 @@ export default function ProductDetailsClient({ initialProduct }) {
           `${API_URL}/api/products/${params.id}`
         );
         setProduct(data);
+        trackViewItem(data);
         setSelectedImageIndex(0);
         if (Array.isArray(data?.sizes) && data.sizes.length > 0) {
           const availableSizes = data.sizes.filter(
