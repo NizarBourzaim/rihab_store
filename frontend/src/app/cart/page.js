@@ -9,6 +9,7 @@ import API_URL from "../../utils/api";
 import bankDetails from "../../utils/bankDetails";
 import BackButton from "../../components/BackButton";
 import { useLanguage } from "../../context/LanguageContext";
+import { trackPurchase } from "../../utils/gtag";
 
 function CopyField({ label, value, t }) {
   const [copied, setCopied] = useState(false);
@@ -105,6 +106,7 @@ export default function CartPage() {
       );
 
       setOrderInfo(data);
+      trackPurchase(payload.items, total, data?.orderId || data?.orderNumber || "");
       setIsSuccess(true);
       clearCart();
     } catch (error) {

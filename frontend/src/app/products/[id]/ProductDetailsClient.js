@@ -8,6 +8,7 @@ import { useParams } from "next/navigation";
 import API_URL from "../../../utils/api";
 import { useLanguage } from "../../../context/LanguageContext";
 import BackButton from "../../../components/BackButton";
+import { trackAddToCart } from "../../../utils/gtag";
 
 const ALL_SIZES = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"];
 
@@ -66,6 +67,7 @@ export default function ProductDetailsClient({ initialProduct }) {
     }
     setSizeError("");
     addToCart(product, sizeToUse);
+    trackAddToCart(product, sizeToUse);
   };
 
   if (!product) {
