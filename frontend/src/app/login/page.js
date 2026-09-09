@@ -15,12 +15,17 @@ export default function LoginPage() {
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [needsVerification, setNeedsVerification] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const router = useRouter();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    if (isSubmitting) return;
+
     setError("");
     setNeedsVerification(false);
+    setIsSubmitting(true);
 
     try {
       const { data } = await axios.post(`${API_URL}/api/auth/login`, form);
@@ -35,7 +40,14 @@ export default function LoginPage() {
       if (err.response?.status === 403 && err.response?.data?.needsVerification) {
         setNeedsVerification(true);
       }
-      setError(err.response?.data?.message || t("loginFailed"));
+
+      if (err.response?.status === 429) {
+        setError("Too many login attempts. Please wait a moment and try again.");
+      } else {
+        setError(err.response?.data?.message || t("loginFailed"));
+      }
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -96,7 +108,9 @@ export default function LoginPage() {
             )}
           </button>
         </div>
-        <button className="btn-main mt-4">{t("login")}</button>
+        <button className="btn-main mt-4" disabled={isSubmitting} aria-busy={isSubmitting}>
+          {isSubmitting ? "Please wait..." : t("login")}
+        </button>
       </form>
 
       <div className="mt-6 flex flex-col gap-3 text-center text-sm">

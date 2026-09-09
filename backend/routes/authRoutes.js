@@ -16,7 +16,7 @@ const {
 // Generous enough for normal use, tight enough to blunt brute-forcing passwords/codes.
 const authLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
-  max: 10,
+  max: 30,
   standardHeaders: true,
   legacyHeaders: false,
   message: { message: "Too many attempts. Please try again later." },
