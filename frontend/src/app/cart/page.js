@@ -417,7 +417,11 @@ export default function CartPage() {
 
           <div className="mt-8 glass rounded-3xl p-8 text-white">
             <h2 className="text-2xl font-bold text-gold-gradient">{t("orderSummary")}</h2>
-            <p className="mt-4 text-xl font-semibold bg-white/5 inline-block px-4 py-2 rounded-xl border border-white/10">{t("total")}: <span className="text-gold-gradient">{total} {t("mad")}</span></p>
+            <div className="mt-4 space-y-2 text-lg font-semibold">
+              <p>{t("total")} : <span className="text-gold-gradient">{total}{t("mad")}</span></p>
+              <p>{t("advanceToPay")} : <span className="text-gold-gradient">200{t("mad")}</span></p>
+              <p>{t("remainingToPay")} : <span className="text-gold-gradient">{Math.max(total - 200, 0)}{t("mad")}</span></p>
+            </div>
 
             <div className="mt-6">
               <button
@@ -425,7 +429,7 @@ export default function CartPage() {
                 disabled={loading}
                 className="btn-main px-10 py-4 disabled:opacity-60"
               >
-                {loading ? t("creatingOrder") : t("payNow")}
+                {loading ? t("creatingOrder") : t("payAdvance")}
               </button>
             </div>
           </div>
