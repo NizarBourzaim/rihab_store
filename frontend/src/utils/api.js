@@ -2,6 +2,6 @@ const isLocalhost = typeof window !== "undefined" && window.location.hostname ==
 
 const API_URL = isLocalhost
   ? "http://localhost:5050"
-  : (process.env.NEXT_PUBLIC_API_URL || "https://rihab-backend.onrender.com");
+  : (process.env.NEXT_PUBLIC_API_URL || "https://api.rinifaza.com");
 
 export default API_URL;
