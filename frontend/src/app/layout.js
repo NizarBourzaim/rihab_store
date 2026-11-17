@@ -17,7 +17,7 @@ export const metadata = {
     "Discover elegant modest fashion and limited capsule collections by Rinifaza, designed for women who value luxury, faith, and individuality.",
   applicationName: "Rinifaza",
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    icon: [{ url: "/icon.png", type: "image/png", sizes: "144x144" }],
   },
   keywords: [
     "modest fashion",
