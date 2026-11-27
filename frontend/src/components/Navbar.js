@@ -139,11 +139,11 @@ export default function Navbar() {
 
   return (
     <header ref={navRef} className="w-full border-b border-white/10 bg-[#0a0a0a]/90 backdrop-blur-md sticky top-0 z-50">
-      <div className="container-custom flex justify-between items-center py-3.5">
+      <div className="container-custom grid grid-cols-[minmax(0,1fr)_auto] items-center py-3.5 md:flex md:justify-between">
         <Link
           href="/"
           onClick={() => setIsMobileMenuOpen(false)}
-          className="text-gold-gradient uppercase shrink-0"
+          className="justify-self-center text-gold-gradient uppercase shrink-0"
           style={{
             fontFamily: "Georgia, serif",
             fontSize: "clamp(0.95rem, 2.5vw, 1.2rem)",
