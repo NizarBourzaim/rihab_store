@@ -18,7 +18,7 @@ async function sendEmail({ to, subject, html }) {
     : to.split(",").map((addr) => addr.trim()).filter(Boolean);
 
   const { error } = await resend.emails.send({
-    from: "Rinifaza Store <noreply@rinifaza.com>",
+    from: "Rinifaza <noreply@rinifaza.com>",
     replyTo: "rinifaza.store@gmail.com",
     to: recipients,
     subject,

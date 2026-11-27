@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "../context/LanguageContext";
 
@@ -16,22 +15,6 @@ export default function Hero() {
 
       <div className="container-custom relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <motion.div
-            initial={{ opacity: 1, y: 0 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-            className="mt-6 flex justify-center"
-          >
-            <Image
-              src="/logo.png"
-              alt="Rinifaza Store"
-              width={1872}
-              height={546}
-              className="object-contain drop-shadow-[0_0_40px_rgba(212,175,55,0.5)] w-full max-w-[420px] sm:max-w-[600px] md:max-w-[750px] lg:max-w-[900px] h-auto"
-              priority
-            />
-          </motion.div>
-
           <motion.p
             initial={{ opacity: 0, y: 35 }}
             animate={{ opacity: 1, y: 0 }}
