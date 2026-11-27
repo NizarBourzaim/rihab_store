@@ -11,6 +11,12 @@ import { useLanguage } from "../../context/LanguageContext";
 import BackButton from "../../components/BackButton";
 import { trackViewItemList } from "../../utils/gtag";
 
+function getGalleryImageUrl(url) {
+  return typeof url === "string" && url.includes("res.cloudinary.com/")
+    ? url.replace("/image/upload/", "/image/upload/f_auto,q_auto,w_1200/")
+    : url;
+}
+
 export default function ProductsClient({ initialProducts = [] }) {
   const { t } = useLanguage();
   const [products, setProducts] = useState(initialProducts);
@@ -19,6 +25,21 @@ export default function ProductsClient({ initialProducts = [] }) {
   const [selectedSizes, setSelectedSizes] = useState({});
   const [sizeErrorProductId, setSizeErrorProductId] = useState(null);
   const router = useRouter();
+
+  useEffect(() => {
+    if (!selectedGallery || selectedGallery.images.length < 2) return;
+
+    const imageCount = selectedGallery.images.length;
+    const adjacentIndexes = [
+      (selectedGallery.index + 1) % imageCount,
+      (selectedGallery.index - 1 + imageCount) % imageCount,
+    ];
+
+    adjacentIndexes.forEach((index) => {
+      const image = new window.Image();
+      image.src = getGalleryImageUrl(selectedGallery.images[index]);
+    });
+  }, [selectedGallery]);
 
   // Sync with backend on mount to catch any recent edits
   useEffect(() => {
@@ -222,7 +243,7 @@ export default function ProductsClient({ initialProducts = [] }) {
               className="relative max-w-5xl w-full h-[80vh]"
             >
               <Image
-                src={selectedGallery.images[selectedGallery.index]}
+                src={getGalleryImageUrl(selectedGallery.images[selectedGallery.index])}
                 alt="Full preview"
                 fill
                 sizes="100vw"
