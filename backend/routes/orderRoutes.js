@@ -291,7 +291,7 @@ router.get("/:id/download", async (req, res) => {
     } else {
       doc.fillColor("#BF953F")
          .fontSize(24)
-         .text("RINIFAZA", logoX, 45, { align: "left" });
+         .text("RINIFAZA STORE", logoX, 45, { align: "left" });
     }
 
     const taglineY = 88;
@@ -374,7 +374,7 @@ router.get("/:id/download", async (req, res) => {
 
     // Footer Message
     doc.fillColor("#aaaaaa").fontSize(10).font("Helvetica-Oblique")
-       .text("Thank you for shopping with Rinifaza!", 50, 730, { align: "center", width: 500 });
+       .text("Thank you for shopping with Rinifaza Store!", 50, 730, { align: "center", width: 500 });
 
     doc.end();
   } catch (error) {

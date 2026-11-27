@@ -40,11 +40,11 @@ function isNonEmptyString(value) {
 function sendVerificationEmail(email, code) {
   return sendEmail({
     to: email,
-    subject: "Verify your Rinifaza account",
+    subject: "Verify your Rinifaza Store account",
     html: `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ddd; border-radius: 10px;">
         <h2 style="color: #D4AF37; text-align: center;">Verify your email</h2>
-        <p>Thanks for registering with Rinifaza. Enter this code to verify your account:</p>
+        <p>Thanks for registering with Rinifaza Store. Enter this code to verify your account:</p>
         <div style="text-align: center; margin: 30px 0;">
           <span style="font-size: 32px; font-weight: bold; letter-spacing: 8px; color: #D4AF37;">${code}</span>
         </div>

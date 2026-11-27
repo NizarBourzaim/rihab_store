@@ -9,6 +9,10 @@ export default function Footer() {
     <footer className="border-t border-white/10 mt-10">
       <div className="container-custom py-8 flex flex-col md:flex-row items-center justify-between gap-6 relative">
         <div className="flex-1 w-full text-center md:text-left">
+          <h3 className="text-lg font-semibold text-gold-gradient">Rinifaza Store</h3>
+          <p className="text-white/50 text-sm mt-1">
+            {t("footerMission")}
+          </p>
         </div>
 
         <div className="flex-1 w-full flex justify-center order-first md:order-none">
@@ -18,7 +22,7 @@ export default function Footer() {
         </div>
 
         <div className="flex-1 w-full text-center md:text-right text-white/50 text-sm">
-          © 2026. {t("allRightsReserved")}
+          © 2026 Rinifaza. {t("allRightsReserved")}
         </div>
       </div>
     </footer>

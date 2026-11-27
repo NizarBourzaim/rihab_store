@@ -32,7 +32,7 @@ export const translations = {
     feature3Desc: "Impeccable structural tailoring and premium fabrics handpicked to honor your identity without compromise.",
     
     // Footer
-    footerMission: "Premium experience at Rinifaza.",
+    footerMission: "Premium experience at Rinifaza Store.",
     officialWebsite: "Rinifaza Official Website",
     allRightsReserved: "All rights reserved.",
 
@@ -147,7 +147,7 @@ export const translations = {
     dontHaveAccount: "Don't have an account?",
     haveAccount: "Already have an account?",
     loginFailed: "Login failed",
-    joinRinifaza: "Join Rinifaza",
+    joinRinifaza: "Join Rinifaza Store",
     accountCreatedSuccess: "Account created successfully",
     registrationFailed: "Registration failed",
     creatingAccount: "Creating account...",
@@ -209,14 +209,14 @@ export const translations = {
     feature3Desc: "Des collections d'exception, un service irréprochable. C'est notre standard, pas une exception.",
     
     // Footer
-    footerMission: "Une expérience premium chez Rinifaza.",
+    footerMission: "Une expérience premium chez Rinifaza Store.",
     officialWebsite: "Site Officiel Rinifaza",
     allRightsReserved: "Tous droits réservés.",
 
     // About Page
     aboutEyebrow: "Notre Histoire",
     aboutTitle: "Rinifaza",
-    aboutIntro: "Rinifaza est né d'une conviction simple : la mode modeste mérite d'être luxueuse. Nous sélectionnons des pièces élégantes et de haute qualité pour les femmes qui refusent de choisir entre leurs valeurs et leur style.",
+    aboutIntro: "Rinifaza Store est né d'une conviction simple : la mode modeste mérite d'être luxueuse. Nous sélectionnons des pièces élégantes et de haute qualité pour les femmes qui refusent de choisir entre leurs valeurs et leur style.",
     aboutStoryTitle: "Notre Histoire : Une Vision Familiale du Luxe Modeste",
     aboutStoryIntro: "Derrière chaque grande marque se cache une histoire vraie — une frustration transformée en ambition.",
     aboutStorySection1Title: "Une Affaire de Famille : La Force d'un Trio",
@@ -324,7 +324,7 @@ export const translations = {
     dontHaveAccount: "Vous n'avez pas de compte ?",
     haveAccount: "Vous avez déjà un compte ?",
     loginFailed: "Échec de la connexion",
-    joinRinifaza: "Rejoignez Rinifaza",
+    joinRinifaza: "Rejoignez Rinifaza Store",
     accountCreatedSuccess: "Compte créé avec succès",
     registrationFailed: "Échec de l'inscription",
     creatingAccount: "Création du compte...",
@@ -386,14 +386,14 @@ export const translations = {
     feature3Desc: "واجهة متجر أنيقة مستوحاة من جماليات المحافظ الحديثة.",
     
     // Footer
-    footerMission: "تجربة متميزة في رينيفازا.",
+    footerMission: "تجربة متميزة في متجر رينيفازا.",
     officialWebsite: "موقع رينيفازا الرسمي",
     allRightsReserved: "جميع الحقوق محفوظة.",
 
     // About Page
     aboutEyebrow: "قصتنا",
     aboutTitle: "رينيفازا",
-    aboutIntro: "وُلدت رينيفازا من إيمان بسيط: الأزياء المحتشمة تستحق أن تكون فاخرة. نختار بعناية قطعاً أنيقة وعالية الجودة للمرأة التي ترفض التنازل بين قيمها وأناقتها.",
+    aboutIntro: "وُلد متجر رينيفازا من إيمان بسيط: الأزياء المحتشمة تستحق أن تكون فاخرة. نختار بعناية قطعاً أنيقة وعالية الجودة للمرأة التي ترفض التنازل بين قيمها وأناقتها.",
     aboutStoryTitle: "قصتنا: رؤية عائلية للفخامة المحتشمة",
     aboutStoryIntro: "خلف كل علامة تجارية عظيمة تكمن قصة حقيقية - إحباط تحوّل إلى طموح.",
     aboutStorySection1Title: "شأن عائلي: قوة الثلاثي",
@@ -501,7 +501,7 @@ export const translations = {
     dontHaveAccount: "ليس لديك حساب؟",
     haveAccount: "لديك حساب بالفعل؟",
     loginFailed: "فشل تسجيل الدخول",
-    joinRinifaza: "انضم إلى رينيفازا",
+    joinRinifaza: "انضم إلى متجر رينيفازا",
     accountCreatedSuccess: "تم إنشاء الحساب بنجاح",
     registrationFailed: "فشل التسجيل",
     creatingAccount: "جاري إنشاء الحساب...",

@@ -152,11 +152,11 @@ export default function Navbar() {
             whiteSpace: "nowrap",
           }}
         >
-          Riniifaza
+          Rinifaza Store
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6 text-sm ml-auto">
+        <nav className="hidden md:flex items-center gap-6 text-sm">
           <Link href="/" className="hover:text-gold-gradient transition-all">{t("home")}</Link>
           <Link href="/about" className="hover:text-gold-gradient transition-all">{t("about")}</Link>
           <Link href="/products" className="hover:text-gold-gradient transition-all">{t("products")}</Link>
