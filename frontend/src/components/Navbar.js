@@ -152,7 +152,7 @@ export default function Navbar() {
             whiteSpace: "nowrap",
           }}
         >
-          Rinifaza Store
+          Rinifaza
         </Link>
 
         {/* Desktop Nav */}
