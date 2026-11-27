@@ -12,6 +12,12 @@ import { trackAddToCart, trackViewItem } from "../../../utils/gtag";
 
 const ALL_SIZES = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"];
 
+function getProductImageUrl(url) {
+  return typeof url === "string" && url.includes("res.cloudinary.com/")
+    ? url.replace("/image/upload/", "/image/upload/f_auto,q_auto,w_1200/")
+    : url;
+}
+
 export default function ProductDetailsClient({ initialProduct }) {
   const { t } = useLanguage();
   const { addToCart } = useCart();
@@ -95,10 +101,11 @@ export default function ProductDetailsClient({ initialProduct }) {
         <div className="grid lg:grid-cols-2 gap-10 items-start">
           <div className="glass rounded-[28px] p-4 relative min-h-[400px] h-[600px] flex items-center justify-center">
             <Image
-              src={productImages[selectedImageIndex] || product.image}
+              src={getProductImageUrl(productImages[selectedImageIndex] || product.image)}
               alt={product.name}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
+              preload
               className="object-contain rounded-2xl"
             />
             {productImages.length > 1 && (
